@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/zepto_background"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/tagline"
+        android:text="Groceries \nDelivered in \n10 mins"
+        android:layout_marginTop="110dp"
+        android:layout_marginLeft="28dp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="13sp"
+        android:fontFamily="serif-monospace"
+        />
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:id="@+id/phoneInput"
+        android:layout_below="@+id/tagline"
+        android:layout_marginHorizontal="35dp"
+        android:hint="+91 Enter Phone Number"
+        android:textColorHint="#999999"
+        android:layout_marginTop="30dp"
+        />
+
+    <Button
+        android:id="@+id/continuebtn"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_below="@+id/phoneInput"
+        android:layout_marginHorizontal="50dp"
+        android:layout_marginTop="9dp"
+        android:padding="10dp"
+        android:text="Continue"
+        android:backgroundTint="#FA6060"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/termstext"
+        android:text="By clicking Continue, you agree to our \nTerms of use and privacy policy"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="10dp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:textSize="10sp"
+        android:fontFamily="serif-monospace"
+        android:gravity="center"
+        />
+
+
+
+
+</RelativeLayout>
